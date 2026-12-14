@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1791861664 source:c:\iqbal\semester 3\praktikum struktur data\tp5\mahasiswa.cpp
+	"mahasiswa.h"
+
+1791861630 c:\iqbal\semester 3\praktikum struktur data\tp5\mahasiswa.h
+	<iostream>
+	<string>
+
+1791861718 source:c:\iqbal\semester 3\praktikum struktur data\tp5\list.cpp
+	"list.h"
+
+1791861692 c:\iqbal\semester 3\praktikum struktur data\tp5\list.h
+	"mahasiswa.h"
+
+1791861732 source:c:\iqbal\semester 3\praktikum struktur data\tp5\main.cpp
+	<iostream>
+	"mahasiswa.h"
+	"list.h"
+
